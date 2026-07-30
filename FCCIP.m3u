@@ -172,7 +172,7 @@ http://192.168.1.253:8100/rtp/235.254.199.163:7980/?fcc=172.23.2.138:8027
 http://192.168.1.253:8100/rtp/235.254.199.250:7980/?fcc=172.23.2.138:8027
 #EXTINF:-1 tvg-id="求索纪录" catchup="default" catchup-source="rtsp://172.23.2.138/PLTV/101/224/3221227951/10000100000000060000000014779428_0.smil?playseek={utc:YmdHMS}-{utcend:YmdHMS}" tvg-name="求索纪录" tvg-logo="https://pic.erw.cc/epglogo/shuzi/Qiusuo1.png" group-title="数字",求索(高清)
 http://192.168.1.253:8100/rtp/235.254.199.251:7980/?fcc=172.23.2.138:8027
-#EXTINF:-1 tvg-id="欢笑剧场" catchup="default" catchup-source="rtsp://172.23.2.138/PLTV/101/224/3221227982/10000100000000060000000015153082_0.smil?playseek={utc:YmdHMS}-{utcend:YmdHMS}" tvg-name="欢笑剧场" tvg-logo="https://pic.erw.cc/epglogo/shuzi/hxjchd.png" group-title="数字",欢笑剧场HD
+#EXTINF:-1 tvg-id="多彩文体" catchup="default" catchup-source="rtsp://172.23.2.138/PLTV/101/224/3221227982/10000100000000060000000015153082_0.smil?playseek={utc:YmdHMS}-{utcend:YmdHMS}" tvg-name="多彩文体" tvg-logo="https://pic.erw.cc/epglogo/shuzi/hxjchd.png" group-title="数字",欢笑剧场HD
 http://192.168.1.253:8100/rtp/235.254.197.150:7980/?fcc=172.23.2.138:8027
 #EXTINF:-1 tvg-id="都市剧场" catchup="default" catchup-source="rtsp://172.23.2.138/PLTV/101/224/3221227959/10000100000000060000000015153081_0.smil?playseek={utc:YmdHMS}-{utcend:YmdHMS}" tvg-name="都市剧场" tvg-logo="https://pic.erw.cc/epglogo/shuzi/dsjc.png" group-title="数字",都市剧场HD
 http://192.168.1.253:8100/rtp/235.254.197.151:7980/?fcc=172.23.2.138:8027
